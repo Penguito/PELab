@@ -14,74 +14,85 @@ PELab（Penguito Effect Lab）是一个从零实现的 Android 相机与图片�
 
 ### 1. 实时拍摄
 
-| 功能 | 说明 |
-| --- | --- |
-| 前后摄像头切换 | 点击拍摄页的切换按钮，在前置和后置摄像头之间切换，实时查看取景画面。 |
-| 1～3 倍数字变焦 | 在预览画面上用双指张开或捏合，放大或缩小取景范围。 |
-| 点按对焦 | 轻点想要对焦的位置，画面会显示对焦圆环和曝光调节图标。 |
-| 曝光补偿 | 上下拖动对焦圆环旁的太阳图标，实时调亮或调暗画面。停止操作约 3 秒后，控件自动隐藏。 |
-| 拍照后继续编辑 | 按下快门后，将当前渲染画面生成照片，保留拍摄时应用的滤镜，并打开编辑页。 |
+<table>
+  <tr><th align="center" nowrap>功能</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>前后摄像头切换</td><td>点击拍摄页的切换按钮，在前置和后置摄像头之间切换，实时查看取景画面。</td></tr>
+  <tr><td align="center" nowrap>1～3 倍数字变焦</td><td>在预览画面上用双指张开或捏合，放大或缩小取景范围。</td></tr>
+  <tr><td align="center" nowrap>点按对焦</td><td>轻点想要对焦的位置，画面会显示对焦圆环和曝光调节图标。</td></tr>
+  <tr><td align="center" nowrap>曝光补偿</td><td>上下拖动对焦圆环旁的太阳图标，实时调亮或调暗画面。停止操作约 3 秒后，控件自动隐藏。</td></tr>
+  <tr><td align="center" nowrap>拍照后继续编辑</td><td>按下快门后，将当前渲染画面生成照片，保留拍摄时应用的滤镜，并打开编辑页。</td></tr>
+</table>
 
 ### 2. LUT 滤镜
 
-| 功能 | 说明 |
-| --- | --- |
-| 滤镜选择 | 内置 5 款 LUT 滤镜，可在拍摄预览中实时切换。通过相册导入的图片也可以在编辑页应用滤镜。 |
-| 强度调节 | 拖动滑杆在 0～100 之间调节。0 显示滤镜前的画面，100 显示完整的滤镜效果。 |
-| 效果对比 | 按住对比按钮可临时查看滤镜前的画面，松开后恢复当前强度。 |
+<table>
+  <tr><th align="center" nowrap>功能</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>滤镜选择</td><td>内置 5 款 LUT 滤镜，可在拍摄预览中实时切换。通过相册导入的图片也可以在编辑页应用滤镜。</td></tr>
+  <tr><td align="center" nowrap>强度调节</td><td>拖动滑杆在 0～100 之间调节。0 显示滤镜前的画面，100 显示完整的滤镜效果。</td></tr>
+  <tr><td align="center" nowrap>效果对比</td><td>按住对比按钮可临时查看滤镜前的画面，松开后恢复当前强度。</td></tr>
+</table>
 
 ### 3. 图片调节
 
-| 功能 | 说明 |
-| --- | --- |
-| 调光 | 调整亮度、对比度和曝光，也可以通过高光和暗部选项分别调整画面的亮区和暗区。 |
-| 调色 | 通过色温和色调改变画面的色彩倾向，通过饱和度和鲜艳度调整色彩浓淡。 |
-| 细节 | 添加颗粒质感，或用暗角压暗画面边缘。 |
-| 实时预览与对比 | 拖动滑杆即可看到变化。按住对比按钮可暂时恢复当前分类的默认效果，松开后恢复设置。 |
+<table>
+  <tr><th align="center" nowrap>功能</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>调光</td><td>调整亮度、对比度和曝光，也可以通过高光和暗部选项分别调整画面的亮区和暗区。</td></tr>
+  <tr><td align="center" nowrap>调色</td><td>通过色温和色调改变画面的色彩倾向，通过饱和度和鲜艳度调整色彩浓淡。</td></tr>
+  <tr><td align="center" nowrap>细节</td><td>添加颗粒质感，或用暗角压暗画面边缘。</td></tr>
+  <tr><td align="center" nowrap>实时预览与对比</td><td>拖动滑杆即可看到变化。按住对比按钮可暂时恢复当前分类的默认效果，松开后恢复设置。</td></tr>
+</table>
 
 ### 4. 固定比例裁剪
 
-| 功能 | 说明 |
-| --- | --- |
-| 画幅选择 | 支持原画幅、1:1、4:3、3:4、16:9 和 9:16。 |
-| 构图调整 | 借助三分网格定位主体。拖动框内区域可以移动裁剪框，拖动四角可以等比例缩放。 |
-| 裁剪预览 | 进入保存预览时应用裁剪。返回编辑页后，裁剪框的位置和大小会保留。 |
+<table>
+  <tr><th align="center" nowrap>功能</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>画幅选择</td><td>支持原画幅、1:1、4:3、3:4、16:9 和 9:16。</td></tr>
+  <tr><td align="center" nowrap>构图调整</td><td>借助三分网格定位主体。拖动框内区域可以移动裁剪框，拖动四角可以等比例缩放。</td></tr>
+  <tr><td align="center" nowrap>裁剪预览</td><td>进入保存预览时应用裁剪。返回编辑页后，裁剪框的位置和大小会保留。</td></tr>
+</table>
 
 ### 5. 导入与保存
 
-| 功能 | 说明 |
-| --- | --- |
-| 导入本地图片 | 通过系统图片选择器选取一张图片，直接进入编辑页。 |
-| 预览并保存 | 编辑完成后先查看最终效果，确认后以 JPEG 保存到系统相册。 |
+<table>
+  <tr><th align="center" nowrap>功能</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>导入本地图片</td><td>通过系统图片选择器选取一张图片，直接进入编辑页。</td></tr>
+  <tr><td align="center" nowrap>预览并保存</td><td>编辑完成后先查看最终效果，确认后以 JPEG 保存到系统相册。</td></tr>
+</table>
 
 ## 工程架构
 
-![PELab 工程架构与模块依赖](docs/assets/pelab-architecture.svg)
+<p align="center">
+  <img src="docs/assets/pelab-architecture.svg" alt="PELab 工程架构与模块依赖">
+</p>
 
 箭头指向被依赖的模块。相机模块到 SDK 的虚线表示它复用了 SDK 的预览规格定义。
 
-| 模块 | 主要职责 |
-| --- | --- |
-| [`app`](app/) | 提供首页、拍摄与导入入口，打包内置素材。 |
-| [`render-ui`](render-ui/) | 使用 Kotlin 和 XML 实现拍摄、编辑和保存预览页面，管理 `Surface` 生命周期并协调各模块。 |
-| [`render-core-permission`](render-core-permission/) | 检查和申请权限，处理授权结果。 |
-| [`render-core-material`](render-core-material/) | 加载滤镜与编辑项配置，处理图片导入和相册保存。 |
-| [`render-core-camera`](render-core-camera/) | 管理 Camera2 设备与预览会话，执行镜头切换、缩放、对焦和曝光控制。 |
-| [`render-sdk`](render-sdk/) | 通过 Java `RenderEngine` 提供接口，在专用渲染线程上经 JNI 调用 C++ 渲染实现。原生层通过 EGL 管理渲染上下文和输出表面，使用 OpenGL ES 3.0 处理纹理。 |
+<table>
+  <tr><th align="center" nowrap>模块</th><th>主要职责</th></tr>
+  <tr><td align="center" nowrap><a href="app/">app</a></td><td>提供首页、拍摄与导入入口，打包内置素材。</td></tr>
+  <tr><td align="center" nowrap><a href="render-ui/">render-ui</a></td><td>使用 Kotlin 和 XML 实现拍摄、编辑和保存预览页面，管理 <code>Surface</code> 生命周期并协调各模块。</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-permission/">render-core-permission</a></td><td>检查和申请权限，处理授权结果。</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-material/">render-core-material</a></td><td>加载滤镜与编辑项配置，处理图片导入和相册保存。</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-camera/">render-core-camera</a></td><td>管理 Camera2 设备与预览会话，执行镜头切换、缩放、对焦和曝光控制。</td></tr>
+  <tr><td align="center" nowrap><a href="render-sdk/">render-sdk</a></td><td>通过 Java <code>RenderEngine</code> 提供接口，在专用渲染线程上经 JNI 调用 C++ 渲染实现。原生层通过 EGL 管理渲染上下文和输出表面，使用 OpenGL ES 3.0 处理纹理。</td></tr>
+</table>
 
 拍摄页将 `RenderEngine` 创建的输入 `Surface` 交给 Camera2，相机帧经过渲染后显示在页面的 `SurfaceView`。拍摄手势更新 Camera2 的预览请求，滤镜滑杆则把强度传给 `RenderEngine`。编辑页以静态图片作为输入，同样通过 `RenderEngine` 更新图片调节与滤镜参数。
 
 ### 渲染流程
 
-![PELab 渲染流程、滤镜旁路与输出路径](docs/assets/pelab-render-flow.svg)
+<p align="center">
+  <img src="docs/assets/pelab-render-flow.svg" alt="PELab 渲染流程、滤镜旁路与输出路径">
+</p>
 
-| 阶段 | 说明 |
-| --- | --- |
-| 输入归一化 | 相机帧通过 `SurfaceTexture` 进入 `OES Input Pass`，静态图片通过 2D 纹理进入 `Bitmap Input Pass`。两路输入都转换为 RGBA 纹理。 |
-| 图像调节 | `Image Pass` 根据编辑参数实时处理调光、调色和细节效果。 |
-| LUT 滤镜 | 选中滤镜且强度大于 0 时，`Filter Pass` 按强度混合当前画面与 LUT 映射结果。其余情况下，图像调节的结果直接进入输出阶段。 |
-| 屏幕预览 | `Output Pass` 将最终纹理绘制到 `SurfaceView`。 |
-| 拍照与导出 | SDK 按需读回最终纹理并编码为 JPEG。编辑页在进入保存预览时应用裁剪。 |
+<table>
+  <tr><th align="center" nowrap>阶段</th><th>说明</th></tr>
+  <tr><td align="center" nowrap>输入归一化</td><td>相机帧通过 <code>SurfaceTexture</code> 进入 <code>OES Input Pass</code>，静态图片通过 2D 纹理进入 <code>Bitmap Input Pass</code>。两路输入都转换为 RGBA 纹理。</td></tr>
+  <tr><td align="center" nowrap>图像调节</td><td><code>Image Pass</code> 根据编辑参数实时处理调光、调色和细节效果。</td></tr>
+  <tr><td align="center" nowrap>LUT 滤镜</td><td>选中滤镜且强度大于 0 时，<code>Filter Pass</code> 按强度混合当前画面与 LUT 映射结果。其余情况下，图像调节的结果直接进入输出阶段。</td></tr>
+  <tr><td align="center" nowrap>屏幕预览</td><td><code>Output Pass</code> 将最终纹理绘制到 <code>SurfaceView</code>。</td></tr>
+  <tr><td align="center" nowrap>拍照与导出</td><td>SDK 按需读回最终纹理并编码为 JPEG。编辑页在进入保存预览时应用裁剪。</td></tr>
+</table>
 
 ## 本地构建
 
@@ -95,16 +106,17 @@ PELab（Penguito Effect Lab）是一个从零实现的 Android 相机与图片�
 
 ### 工具链版本
 
-| 组件 | 版本 |
-| --- | --- |
-| JDK / JVM target | 17 |
-| Android Gradle Plugin | 9.2.1 |
-| Gradle Wrapper | 9.4.1 |
-| Kotlin | AGP 内置 Kotlin 2.3.10 |
-| compileSdk | Android 36.1 |
-| targetSdk / minSdk | 36 / 26 |
-| NDK | 29.0.14206865 |
-| CMake | 3.22.1 |
+<table>
+  <tr><th align="center" nowrap>组件</th><th>版本</th></tr>
+  <tr><td align="center" nowrap>JDK / JVM target</td><td>17</td></tr>
+  <tr><td align="center" nowrap>Android Gradle Plugin</td><td>9.2.1</td></tr>
+  <tr><td align="center" nowrap>Gradle Wrapper</td><td>9.4.1</td></tr>
+  <tr><td align="center" nowrap>Kotlin</td><td>AGP 内置 Kotlin 2.3.10</td></tr>
+  <tr><td align="center" nowrap>compileSdk</td><td>Android 36.1</td></tr>
+  <tr><td align="center" nowrap>targetSdk / minSdk</td><td>36 / 26</td></tr>
+  <tr><td align="center" nowrap>NDK</td><td>29.0.14206865</td></tr>
+  <tr><td align="center" nowrap>CMake</td><td>3.22.1</td></tr>
+</table>
 
 ## 当前开发进度
 

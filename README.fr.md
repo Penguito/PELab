@@ -14,74 +14,85 @@ PELab (Penguito Effect Lab) est un projet Android de prise de vue et de retouche
 
 ### 1. Prise de vue en temps réel
 
-| Fonctionnalité | Description |
-| --- | --- |
-| Changement de caméra | Touchez le bouton de changement de caméra pour passer de la caméra avant à la caméra arrière, ou inversement, dans l’aperçu en direct. |
-| Zoom numérique de 1 à 3× | Écartez ou rapprochez deux doigts sur l’aperçu pour zoomer ou dézoomer. |
-| Mise au point tactile | Touchez la zone à mettre au point pour afficher le cercle de mise au point et la commande d’exposition. |
-| Compensation d’exposition | Faites glisser le soleil à côté du cercle de mise au point vers le haut ou vers le bas pour éclaircir ou assombrir l’aperçu en direct. Les commandes se masquent après environ 3 secondes d’inactivité. |
-| Retouche après la prise de vue | Appuyez sur le déclencheur pour créer une photo à partir de l’image rendue et l’ouvrir dans l’éditeur avec le filtre appliqué lors de la prise de vue. |
+<table>
+  <tr><th align="center" nowrap>Fonctionnalité</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Changement de caméra</td><td>Touchez le bouton de changement de caméra pour passer de la caméra avant à la caméra arrière, ou inversement, dans l’aperçu en direct.</td></tr>
+  <tr><td align="center" nowrap>Zoom numérique de 1 à 3×</td><td>Écartez ou rapprochez deux doigts sur l’aperçu pour zoomer ou dézoomer.</td></tr>
+  <tr><td align="center" nowrap>Mise au point tactile</td><td>Touchez la zone à mettre au point pour afficher le cercle de mise au point et la commande d’exposition.</td></tr>
+  <tr><td align="center" nowrap>Compensation d’exposition</td><td>Faites glisser le soleil à côté du cercle de mise au point vers le haut ou vers le bas pour éclaircir ou assombrir l’aperçu en direct. Les commandes se masquent après environ 3 secondes d’inactivité.</td></tr>
+  <tr><td align="center" nowrap>Retouche après la prise de vue</td><td>Appuyez sur le déclencheur pour créer une photo à partir de l’image rendue et l’ouvrir dans l’éditeur avec le filtre appliqué lors de la prise de vue.</td></tr>
+</table>
 
 ### 2. Filtres LUT
 
-| Fonctionnalité | Description |
-| --- | --- |
-| Choix du filtre | Choisissez parmi cinq filtres LUT intégrés dans l’aperçu de la caméra ou pendant la retouche d’une image importée de la galerie. |
-| Réglage de l’intensité | Déplacez le curseur entre 0 et 100. À 0, l’image s’affiche sans l’effet du filtre. À 100, l’effet est appliqué à pleine intensité. |
-| Comparaison du filtre | Maintenez le bouton de comparaison enfoncé pour voir temporairement l’image avant le filtre. Relâchez-le pour retrouver l’intensité choisie. |
+<table>
+  <tr><th align="center" nowrap>Fonctionnalité</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Choix du filtre</td><td>Choisissez parmi cinq filtres LUT intégrés dans l’aperçu de la caméra ou pendant la retouche d’une image importée de la galerie.</td></tr>
+  <tr><td align="center" nowrap>Réglage de l’intensité</td><td>Déplacez le curseur entre 0 et 100. À 0, l’image s’affiche sans l’effet du filtre. À 100, l’effet est appliqué à pleine intensité.</td></tr>
+  <tr><td align="center" nowrap>Comparaison du filtre</td><td>Maintenez le bouton de comparaison enfoncé pour voir temporairement l’image avant le filtre. Relâchez-le pour retrouver l’intensité choisie.</td></tr>
+</table>
 
 ### 3. Réglages de l’image
 
-| Fonctionnalité | Description |
-| --- | --- |
-| Lumière | Réglez la luminosité, le contraste et l’exposition, ou ajustez séparément les zones claires et sombres avec les hautes lumières et les ombres. |
-| Couleur | Modifiez l’équilibre des couleurs avec la température et la teinte, puis leur intensité avec la saturation et la vibrance. |
-| Détails | Ajoutez du grain pour donner de la texture ou appliquez un vignettage pour assombrir les bords. |
-| Aperçu en direct et comparaison | Déplacez un curseur pour voir les changements en temps réel. Maintenez le bouton de comparaison enfoncé pour afficher les réglages par défaut de la catégorie active, puis relâchez-le pour retrouver vos réglages. |
+<table>
+  <tr><th align="center" nowrap>Fonctionnalité</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Lumière</td><td>Réglez la luminosité, le contraste et l’exposition, ou ajustez séparément les zones claires et sombres avec les hautes lumières et les ombres.</td></tr>
+  <tr><td align="center" nowrap>Couleur</td><td>Modifiez l’équilibre des couleurs avec la température et la teinte, puis leur intensité avec la saturation et la vibrance.</td></tr>
+  <tr><td align="center" nowrap>Détails</td><td>Ajoutez du grain pour donner de la texture ou appliquez un vignettage pour assombrir les bords.</td></tr>
+  <tr><td align="center" nowrap>Aperçu en direct et comparaison</td><td>Déplacez un curseur pour voir les changements en temps réel. Maintenez le bouton de comparaison enfoncé pour afficher les réglages par défaut de la catégorie active, puis relâchez-le pour retrouver vos réglages.</td></tr>
+</table>
 
 ### 4. Recadrage à proportions fixes
 
-| Fonctionnalité | Description |
-| --- | --- |
-| Choix du format | Choisissez le format d’origine, 1:1, 4:3, 3:4, 16:9 ou 9:16. |
-| Composition | Utilisez la grille des tiers pour placer le sujet. Faites glisser l’intérieur du cadre pour le déplacer, ou l’un de ses coins pour le redimensionner en conservant les proportions choisies. |
-| Aperçu du recadrage | Le recadrage s’applique à l’ouverture de l’aperçu avant enregistrement. Au retour dans l’éditeur, le cadre conserve sa position et sa taille. |
+<table>
+  <tr><th align="center" nowrap>Fonctionnalité</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Choix du format</td><td>Choisissez le format d’origine, 1:1, 4:3, 3:4, 16:9 ou 9:16.</td></tr>
+  <tr><td align="center" nowrap>Composition</td><td>Utilisez la grille des tiers pour placer le sujet. Faites glisser l’intérieur du cadre pour le déplacer, ou l’un de ses coins pour le redimensionner en conservant les proportions choisies.</td></tr>
+  <tr><td align="center" nowrap>Aperçu du recadrage</td><td>Le recadrage s’applique à l’ouverture de l’aperçu avant enregistrement. Au retour dans l’éditeur, le cadre conserve sa position et sa taille.</td></tr>
+</table>
 
 ### 5. Importation et enregistrement
 
-| Fonctionnalité | Description |
-| --- | --- |
-| Importation d’une image locale | Sélectionnez une image à l’aide du sélecteur système pour l’ouvrir directement dans l’éditeur. |
-| Aperçu et enregistrement | Prévisualisez le résultat de la retouche, puis enregistrez-le au format JPEG dans la galerie système. |
+<table>
+  <tr><th align="center" nowrap>Fonctionnalité</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Importation d’une image locale</td><td>Sélectionnez une image à l’aide du sélecteur système pour l’ouvrir directement dans l’éditeur.</td></tr>
+  <tr><td align="center" nowrap>Aperçu et enregistrement</td><td>Prévisualisez le résultat de la retouche, puis enregistrez-le au format JPEG dans la galerie système.</td></tr>
+</table>
 
 ## Architecture du projet
 
-![Architecture et dépendances des modules de PELab](docs/assets/pelab-architecture.fr.svg)
+<p align="center">
+  <img src="docs/assets/pelab-architecture.fr.svg" alt="Architecture et dépendances des modules de PELab">
+</p>
 
 Chaque flèche pointe vers le module utilisé. La flèche en pointillés entre le module caméra et le SDK indique que le module caméra réutilise les définitions de résolution d’aperçu du SDK.
 
-| Module | Responsabilité |
-| --- | --- |
-| [`app`](app/) | Fournit l’écran d’accueil et les points d’entrée pour la prise de vue et l’importation, et intègre les ressources de l’application. |
-| [`render-ui`](render-ui/) | Implémente en Kotlin et XML les écrans de prise de vue, de retouche et d’aperçu avant enregistrement, gère le cycle de vie des `Surface` et coordonne les modules. |
-| [`render-core-permission`](render-core-permission/) | Vérifie et demande les autorisations, puis traite les réponses. |
-| [`render-core-material`](render-core-material/) | Charge les filtres et les configurations de réglage, et gère l’importation et l’enregistrement dans la galerie. |
-| [`render-core-camera`](render-core-camera/) | Gère les périphériques Camera2 et les sessions d’aperçu, ainsi que le changement de caméra, le zoom, la mise au point et l’exposition. |
-| [`render-sdk`](render-sdk/) | Fournit l’API Java `RenderEngine` et appelle le moteur C++ via JNI sur un thread de rendu dédié. La couche native utilise EGL pour gérer le contexte de rendu et la surface de sortie, et OpenGL ES 3.0 pour traiter les textures. |
+<table>
+  <tr><th align="center" nowrap>Module</th><th>Responsabilité</th></tr>
+  <tr><td align="center" nowrap><a href="app/">app</a></td><td>Fournit l’écran d’accueil et les points d’entrée pour la prise de vue et l’importation, et intègre les ressources de l’application.</td></tr>
+  <tr><td align="center" nowrap><a href="render-ui/">render-ui</a></td><td>Implémente en Kotlin et XML les écrans de prise de vue, de retouche et d’aperçu avant enregistrement, gère le cycle de vie des <code>Surface</code> et coordonne les modules.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-permission/">render-core-permission</a></td><td>Vérifie et demande les autorisations, puis traite les réponses.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-material/">render-core-material</a></td><td>Charge les filtres et les configurations de réglage, et gère l’importation et l’enregistrement dans la galerie.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-camera/">render-core-camera</a></td><td>Gère les périphériques Camera2 et les sessions d’aperçu, ainsi que le changement de caméra, le zoom, la mise au point et l’exposition.</td></tr>
+  <tr><td align="center" nowrap><a href="render-sdk/">render-sdk</a></td><td>Fournit l’API Java <code>RenderEngine</code> et appelle le moteur C++ via JNI sur un thread de rendu dédié. La couche native utilise EGL pour gérer le contexte de rendu et la surface de sortie, et OpenGL ES 3.0 pour traiter les textures.</td></tr>
+</table>
 
 L’écran de prise de vue transmet à Camera2 la `Surface` d’entrée créée par `RenderEngine`. Le moteur traite les trames de la caméra et les affiche sur la `SurfaceView`. Les gestes de prise de vue mettent à jour la requête d’aperçu de Camera2, tandis que le curseur du filtre transmet son intensité à `RenderEngine`. L’éditeur utilise une image fixe en entrée et la même API pour mettre à jour les réglages et les filtres.
 
 ### Chaîne de rendu
 
-![Chaîne de rendu de PELab, passage sans filtre et chemins de sortie](docs/assets/pelab-render-flow.fr.svg)
+<p align="center">
+  <img src="docs/assets/pelab-render-flow.fr.svg" alt="Chaîne de rendu de PELab, passage sans filtre et chemins de sortie">
+</p>
 
-| Étape | Description |
-| --- | --- |
-| Normalisation des entrées | Les trames de la caméra arrivent dans `OES Input Pass` via une `SurfaceTexture`. Les images fixes arrivent dans `Bitmap Input Pass` sous forme de textures 2D. Les deux chemins produisent des textures RGBA. |
-| Réglages de l’image | `Image Pass` applique en temps réel les réglages de lumière, de couleur et de détails. |
-| Filtre LUT | Lorsqu’un filtre est sélectionné et que son intensité est supérieure à 0, `Filter Pass` mélange l’image réglée avec le résultat de la LUT selon l’intensité choisie. Sinon, l’image réglée passe directement à la sortie. |
-| Aperçu à l’écran | `Output Pass` affiche la texture finale sur la `SurfaceView`. |
-| Capture et exportation | Le SDK lit la texture finale à la demande et l’encode en JPEG. L’éditeur applique le recadrage à l’ouverture de l’aperçu avant enregistrement. |
+<table>
+  <tr><th align="center" nowrap>Étape</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Normalisation des entrées</td><td>Les trames de la caméra arrivent dans <code>OES Input Pass</code> via une <code>SurfaceTexture</code>. Les images fixes arrivent dans <code>Bitmap Input Pass</code> sous forme de textures 2D. Les deux chemins produisent des textures RGBA.</td></tr>
+  <tr><td align="center" nowrap>Réglages de l’image</td><td><code>Image Pass</code> applique en temps réel les réglages de lumière, de couleur et de détails.</td></tr>
+  <tr><td align="center" nowrap>Filtre LUT</td><td>Lorsqu’un filtre est sélectionné et que son intensité est supérieure à 0, <code>Filter Pass</code> mélange l’image réglée avec le résultat de la LUT selon l’intensité choisie. Sinon, l’image réglée passe directement à la sortie.</td></tr>
+  <tr><td align="center" nowrap>Aperçu à l’écran</td><td><code>Output Pass</code> affiche la texture finale sur la <code>SurfaceView</code>.</td></tr>
+  <tr><td align="center" nowrap>Capture et exportation</td><td>Le SDK lit la texture finale à la demande et l’encode en JPEG. L’éditeur applique le recadrage à l’ouverture de l’aperçu avant enregistrement.</td></tr>
+</table>
 
 ## Compilation locale
 
@@ -95,16 +106,17 @@ L’APK de débogage est généré dans `app/build/outputs/apk/debug/app-debug.a
 
 ### Versions de la chaîne d’outils
 
-| Composant | Version |
-| --- | --- |
-| JDK / cible JVM | 17 |
-| Plugin Android Gradle | 9.2.1 |
-| Wrapper Gradle | 9.4.1 |
-| Kotlin | Kotlin 2.3.10 intégré à AGP |
-| compileSdk | Android 36.1 |
-| targetSdk / minSdk | 36 / 26 |
-| NDK | 29.0.14206865 |
-| CMake | 3.22.1 |
+<table>
+  <tr><th align="center" nowrap>Composant</th><th>Version</th></tr>
+  <tr><td align="center" nowrap>JDK / cible JVM</td><td>17</td></tr>
+  <tr><td align="center" nowrap>Plugin Android Gradle</td><td>9.2.1</td></tr>
+  <tr><td align="center" nowrap>Wrapper Gradle</td><td>9.4.1</td></tr>
+  <tr><td align="center" nowrap>Kotlin</td><td>Kotlin 2.3.10 intégré à AGP</td></tr>
+  <tr><td align="center" nowrap>compileSdk</td><td>Android 36.1</td></tr>
+  <tr><td align="center" nowrap>targetSdk / minSdk</td><td>36 / 26</td></tr>
+  <tr><td align="center" nowrap>NDK</td><td>29.0.14206865</td></tr>
+  <tr><td align="center" nowrap>CMake</td><td>3.22.1</td></tr>
+</table>
 
 ## Avancement actuel du développement
 

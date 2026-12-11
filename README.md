@@ -14,74 +14,85 @@ PELab (Penguito Effect Lab) is an Android camera and photo editing project built
 
 ### 1. Live Capture
 
-| Feature | Description |
-| --- | --- |
-| Switch cameras | Tap the camera switch button to move between the front and rear cameras in the live viewfinder. |
-| 1–3× digital zoom | Spread or pinch two fingers on the preview to zoom in or out. |
-| Tap to focus | Tap the area you want to focus on to display the focus ring and exposure control. |
-| Exposure compensation | Drag the sun icon next to the focus ring up or down to brighten or darken the preview. The controls hide after about 3 seconds of inactivity. |
-| Edit after capture | Press the shutter to turn the current rendered frame into a photo and open it in the editor with the capture filter applied. |
+<table>
+  <tr><th align="center" nowrap>Feature</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Switch cameras</td><td>Tap the camera switch button to move between the front and rear cameras in the live viewfinder.</td></tr>
+  <tr><td align="center" nowrap>1–3× digital zoom</td><td>Spread or pinch two fingers on the preview to zoom in or out.</td></tr>
+  <tr><td align="center" nowrap>Tap to focus</td><td>Tap the area you want to focus on to display the focus ring and exposure control.</td></tr>
+  <tr><td align="center" nowrap>Exposure compensation</td><td>Drag the sun icon next to the focus ring up or down to brighten or darken the preview. The controls hide after about 3 seconds of inactivity.</td></tr>
+  <tr><td align="center" nowrap>Edit after capture</td><td>Press the shutter to turn the current rendered frame into a photo and open it in the editor with the capture filter applied.</td></tr>
+</table>
 
 ### 2. LUT Filters
 
-| Feature | Description |
-| --- | --- |
-| Filter selection | Choose from five built-in LUT filters in the live camera preview or while editing an image imported from the gallery. |
-| Intensity control | Drag the slider from 0 to 100. At 0, you see the image before the filter. At 100, you see the full filter effect. |
-| Filter comparison | Press and hold the compare button to see the image before the filter. Release it to restore the selected intensity. |
+<table>
+  <tr><th align="center" nowrap>Feature</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Filter selection</td><td>Choose from five built-in LUT filters in the live camera preview or while editing an image imported from the gallery.</td></tr>
+  <tr><td align="center" nowrap>Intensity control</td><td>Drag the slider from 0 to 100. At 0, you see the image before the filter. At 100, you see the full filter effect.</td></tr>
+  <tr><td align="center" nowrap>Filter comparison</td><td>Press and hold the compare button to see the image before the filter. Release it to restore the selected intensity.</td></tr>
+</table>
 
 ### 3. Image Adjustments
 
-| Feature | Description |
-| --- | --- |
-| Light | Adjust brightness, contrast, and exposure, or fine-tune the light and dark areas separately with the highlights and shadows controls. |
-| Color | Use warmth and tint to shift the color balance, and saturation and vibrance to adjust color intensity. |
-| Details | Add grain for texture or apply a vignette to darken the edges. |
-| Live preview and comparison | Drag a slider to see changes in real time. Press and hold the compare button to preview the current category at its default settings, then release it to restore your adjustments. |
+<table>
+  <tr><th align="center" nowrap>Feature</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Light</td><td>Adjust brightness, contrast, and exposure, or fine-tune the light and dark areas separately with the highlights and shadows controls.</td></tr>
+  <tr><td align="center" nowrap>Color</td><td>Use warmth and tint to shift the color balance, and saturation and vibrance to adjust color intensity.</td></tr>
+  <tr><td align="center" nowrap>Details</td><td>Add grain for texture or apply a vignette to darken the edges.</td></tr>
+  <tr><td align="center" nowrap>Live preview and comparison</td><td>Drag a slider to see changes in real time. Press and hold the compare button to preview the current category at its default settings, then release it to restore your adjustments.</td></tr>
+</table>
 
 ### 4. Fixed-Ratio Cropping
 
-| Feature | Description |
-| --- | --- |
-| Aspect ratio | Choose the original aspect ratio, 1:1, 4:3, 3:4, 16:9, or 9:16. |
-| Composition | Use the rule-of-thirds grid to position your subject. Drag inside the frame to move it, or drag a corner to resize it while keeping the selected ratio. |
-| Crop preview | The app applies the crop when you open the save preview. Returning to the editor preserves the crop frame’s position and size. |
+<table>
+  <tr><th align="center" nowrap>Feature</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Aspect ratio</td><td>Choose the original aspect ratio, 1:1, 4:3, 3:4, 16:9, or 9:16.</td></tr>
+  <tr><td align="center" nowrap>Composition</td><td>Use the rule-of-thirds grid to position your subject. Drag inside the frame to move it, or drag a corner to resize it while keeping the selected ratio.</td></tr>
+  <tr><td align="center" nowrap>Crop preview</td><td>The app applies the crop when you open the save preview. Returning to the editor preserves the crop frame’s position and size.</td></tr>
+</table>
 
 ### 5. Import and Save
 
-| Feature | Description |
-| --- | --- |
-| Import a local image | Select one image with the system photo picker to open it directly in the editor. |
-| Preview and save | Preview the finished edit, then save it as a JPEG to the system gallery. |
+<table>
+  <tr><th align="center" nowrap>Feature</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Import a local image</td><td>Select one image with the system photo picker to open it directly in the editor.</td></tr>
+  <tr><td align="center" nowrap>Preview and save</td><td>Preview the finished edit, then save it as a JPEG to the system gallery.</td></tr>
+</table>
 
 ## Project Architecture
 
-![PELab project architecture and module dependencies](docs/assets/pelab-architecture.en.svg)
+<p align="center">
+  <img src="docs/assets/pelab-architecture.en.svg" alt="PELab project architecture and module dependencies">
+</p>
 
 Arrows point to the dependency. The dashed arrow from the camera module to the SDK shows that the camera module reuses the SDK’s preview resolution definitions.
 
-| Module | Responsibility |
-| --- | --- |
-| [`app`](app/) | Provides the home screen and entry points for capture and import, and bundles built-in assets. |
-| [`render-ui`](render-ui/) | Implements the capture, editor, and save preview screens in Kotlin and XML, manages the `Surface` lifecycle, and coordinates the modules. |
-| [`render-core-permission`](render-core-permission/) | Checks and requests permissions and handles the results. |
-| [`render-core-material`](render-core-material/) | Loads filter assets and adjustment configurations, and handles image imports and gallery saves. |
-| [`render-core-camera`](render-core-camera/) | Manages Camera2 devices and preview sessions, including camera switching, zoom, focus, and exposure. |
-| [`render-sdk`](render-sdk/) | Exposes the Java `RenderEngine` API and calls the C++ renderer via JNI on a dedicated render thread. The native layer uses EGL to manage the rendering context and output surface, and OpenGL ES 3.0 to process textures. |
+<table>
+  <tr><th align="center" nowrap>Module</th><th>Responsibility</th></tr>
+  <tr><td align="center" nowrap><a href="app/">app</a></td><td>Provides the home screen and entry points for capture and import, and bundles built-in assets.</td></tr>
+  <tr><td align="center" nowrap><a href="render-ui/">render-ui</a></td><td>Implements the capture, editor, and save preview screens in Kotlin and XML, manages the <code>Surface</code> lifecycle, and coordinates the modules.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-permission/">render-core-permission</a></td><td>Checks and requests permissions and handles the results.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-material/">render-core-material</a></td><td>Loads filter assets and adjustment configurations, and handles image imports and gallery saves.</td></tr>
+  <tr><td align="center" nowrap><a href="render-core-camera/">render-core-camera</a></td><td>Manages Camera2 devices and preview sessions, including camera switching, zoom, focus, and exposure.</td></tr>
+  <tr><td align="center" nowrap><a href="render-sdk/">render-sdk</a></td><td>Exposes the Java <code>RenderEngine</code> API and calls the C++ renderer via JNI on a dedicated render thread. The native layer uses EGL to manage the rendering context and output surface, and OpenGL ES 3.0 to process textures.</td></tr>
+</table>
 
 The capture screen passes the input `Surface` created by `RenderEngine` to Camera2. The renderer processes the camera frames and draws them to the screen’s `SurfaceView`. Capture gestures update the Camera2 preview request, while the filter slider sends intensity updates to `RenderEngine`. The editor uses a still image as input and sends image adjustment and filter updates through the same API.
 
 ### Rendering Pipeline
 
-![PELab rendering pipeline, filter bypass, and output paths](docs/assets/pelab-render-flow.en.svg)
+<p align="center">
+  <img src="docs/assets/pelab-render-flow.en.svg" alt="PELab rendering pipeline, filter bypass, and output paths">
+</p>
 
-| Stage | Description |
-| --- | --- |
-| Input normalization | Camera frames enter the `OES Input Pass` through a `SurfaceTexture`. Still images enter the `Bitmap Input Pass` as 2D textures. Both paths produce RGBA textures. |
-| Image adjustments | The `Image Pass` applies light, color, and detail adjustments in real time. |
-| LUT filtering | When a filter is selected and its intensity is above 0, the `Filter Pass` blends the adjusted image with the LUT-mapped result at the selected intensity. Otherwise, the adjusted image goes directly to output. |
-| Screen preview | The `Output Pass` draws the final texture to the `SurfaceView`. |
-| Capture and export | The SDK reads back the final texture on demand and encodes it as JPEG. The editor applies the crop when opening the save preview. |
+<table>
+  <tr><th align="center" nowrap>Stage</th><th>Description</th></tr>
+  <tr><td align="center" nowrap>Input normalization</td><td>Camera frames enter the <code>OES Input Pass</code> through a <code>SurfaceTexture</code>. Still images enter the <code>Bitmap Input Pass</code> as 2D textures. Both paths produce RGBA textures.</td></tr>
+  <tr><td align="center" nowrap>Image adjustments</td><td>The <code>Image Pass</code> applies light, color, and detail adjustments in real time.</td></tr>
+  <tr><td align="center" nowrap>LUT filtering</td><td>When a filter is selected and its intensity is above 0, the <code>Filter Pass</code> blends the adjusted image with the LUT-mapped result at the selected intensity. Otherwise, the adjusted image goes directly to output.</td></tr>
+  <tr><td align="center" nowrap>Screen preview</td><td>The <code>Output Pass</code> draws the final texture to the <code>SurfaceView</code>.</td></tr>
+  <tr><td align="center" nowrap>Capture and export</td><td>The SDK reads back the final texture on demand and encodes it as JPEG. The editor applies the crop when opening the save preview.</td></tr>
+</table>
 
 ## Build Locally
 
@@ -95,16 +106,17 @@ The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. The m
 
 ### Toolchain Versions
 
-| Component | Version |
-| --- | --- |
-| JDK / JVM target | 17 |
-| Android Gradle Plugin | 9.2.1 |
-| Gradle Wrapper | 9.4.1 |
-| Kotlin | Kotlin 2.3.10 bundled with AGP |
-| compileSdk | Android 36.1 |
-| targetSdk / minSdk | 36 / 26 |
-| NDK | 29.0.14206865 |
-| CMake | 3.22.1 |
+<table>
+  <tr><th align="center" nowrap>Component</th><th>Version</th></tr>
+  <tr><td align="center" nowrap>JDK / JVM target</td><td>17</td></tr>
+  <tr><td align="center" nowrap>Android Gradle Plugin</td><td>9.2.1</td></tr>
+  <tr><td align="center" nowrap>Gradle Wrapper</td><td>9.4.1</td></tr>
+  <tr><td align="center" nowrap>Kotlin</td><td>Kotlin 2.3.10 bundled with AGP</td></tr>
+  <tr><td align="center" nowrap>compileSdk</td><td>Android 36.1</td></tr>
+  <tr><td align="center" nowrap>targetSdk / minSdk</td><td>36 / 26</td></tr>
+  <tr><td align="center" nowrap>NDK</td><td>29.0.14206865</td></tr>
+  <tr><td align="center" nowrap>CMake</td><td>3.22.1</td></tr>
+</table>
 
 ## Current Development Progress
 
